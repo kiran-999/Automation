@@ -28,7 +28,7 @@ def main():
             print("invalid number of arguments")
             return
 
-    print("*"*10,"welcome to division program","*"*10)
+    print("*"*7,"welcome to division program","*"*7)
     print("*" *40)
 
 
