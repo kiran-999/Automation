@@ -14,3 +14,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+#cmd line: python FunctionalCLA_Filter.py 10 2
