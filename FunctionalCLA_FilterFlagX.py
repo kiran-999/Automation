@@ -40,7 +40,7 @@ def main():
     print("division is :", ans)
 
     print("*" *40)
-    print("thanks you")
+    print("*"*15,"thanks you","*"*15)
 
 if __name__ == "__main__":
     main()
