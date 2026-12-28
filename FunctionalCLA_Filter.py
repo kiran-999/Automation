@@ -8,9 +8,9 @@ def main():
     no1 = int(sys.argv[1])
     no2 = int(sys.argv[2])
 
-    ans = no1 +no2
+    ans = no1 / no2
 
-    print("addition is :", ans)
+    print("division is :", ans)
 
 if __name__ == "__main__":
     main()
