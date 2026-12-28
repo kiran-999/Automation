@@ -18,6 +18,10 @@ def main():
             print("first number: any integer")
             print("second number: any integer")
             return
+
+        else:
+             print("invalid command line arguments")
+             return 
          
 
     if (len(sys.argv) != 3):
