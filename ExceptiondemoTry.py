@@ -8,6 +8,9 @@ def main():
         no2 = int(input())
 
         ans =  no1 / no2
+    
+    except ZeroDivisionError:
+        print("Error: Division by zero is not allowed.")
 
     print("division is : ", ans)
 
