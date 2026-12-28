@@ -28,7 +28,7 @@ def main():
             print("invalid number of arguments")
             return
 
-    print("*"*7,"welcome to division program","*"*7)
+    print("*"*5,"welcome to division program","*"*5)
     print("*" *40)
 
 
@@ -40,7 +40,7 @@ def main():
     print("division is :", ans)
 
     print("*" *40)
-    print("*"*15,"thanks you","*"*15)
+    print("*"*13,"thanks you","*"*13)
 
 if __name__ == "__main__":
     main()
