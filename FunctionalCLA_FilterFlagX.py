@@ -7,6 +7,17 @@ def main():
         print("used --u for usage")
         return
 
+    if(len(sys.argv) == 2):
+        if(sys.argv[1] == "--h" or "--H"):
+            print("please provide two numbers as command line arguments")
+            print("example: python{sys.argv[0]} 10 2")
+            return
+
+        elif(sys.argv[1]=="--u" or "--U"):
+            print("example: python{sys.argv[0]} 10 2")
+            
+         
+
     if (len(sys.argv) != 3):
             print("invalid number of arguments")
             return
@@ -22,4 +33,4 @@ if __name__ == "__main__":
     main()
 
 
-#cmd line: python FunctionalCLA_Filter.py 10 2
+#cmd line: python FunctionalCLA_Filter.py 10 2      
