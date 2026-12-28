@@ -28,12 +28,19 @@ def main():
             print("invalid number of arguments")
             return
 
+    print("*"*10,"welcome to division program","*"*10)
+    print("*" *40)
+
+
     no1 = int(sys.argv[1])
     no2 = int(sys.argv[2])
 
     ans = no1 / no2
 
     print("division is :", ans)
+
+    print("*" *40)
+    print("thanks you")
 
 if __name__ == "__main__":
     main()
