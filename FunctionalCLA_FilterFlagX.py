@@ -15,7 +15,9 @@ def main():
 
         elif(sys.argv[1]=="--u" or "--U"):
             print("example: python{sys.argv[0]} 10 2")
-            
+            print("first number: any integer")
+            print("second number: any integer")
+            return
          
 
     if (len(sys.argv) != 3):
