@@ -14,5 +14,5 @@ def main():
 
     print("division is : ", ans)
 
-if __name__ == " __main__":
+if __name__ == "__main__":
     main()
