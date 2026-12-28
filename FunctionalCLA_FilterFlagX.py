@@ -10,11 +10,11 @@ def main():
     if(len(sys.argv) == 2):
         if(sys.argv[1] == "--h" or "--H"):
             print("please provide two numbers as command line arguments")
-            print("example: python{sys.argv[0]} 10 2")
+            print(f"example: python{sys.argv[0]} 10 2")
             return
 
         elif(sys.argv[1]=="--u" or "--U"):
-            print("example: python{sys.argv[0]} 10 2")
+            print(f"example: python{sys.argv[0]} 10 2")
             print("first number: any integer")
             print("second number: any integer")
             return
