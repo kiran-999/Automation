@@ -2,7 +2,7 @@ import sys
 
 def main():
     if (len(sys.argv) != 3):
-        print("please enter atlest two numbers")
+        print("invalid number of arguments")
         return
 
     no1 = int(sys.argv[1])
