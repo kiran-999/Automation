@@ -1,13 +1,13 @@
 import sys
 
 def main():
-    if (len(sys.argv) !== 1):
+    if (len(sys.argv) == 1):
         print("unable to process the command line arguments")
         print("used --h for help")
         print("used --u for usage")
         return
 
-    if (len(sys.argv) !== 3):
+    if (len(sys.argv) == 3):
             print("invalid number of arguments")
             return
 
