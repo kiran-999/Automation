@@ -12,6 +12,9 @@ def main():
     except ZeroDivisionError:
         print("Error: Division by zero is not allowed.")
 
+    except ValueError:
+        print("error: division by non-integer is not allowed")
+
     print("division is : ", ans)
 
 if __name__ == "__main__":
