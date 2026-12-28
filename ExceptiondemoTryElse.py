@@ -17,7 +17,8 @@ def main():
         print("error: division by non-integer is not allowed")
         return
 
-    print("division is : ", ans)
+    else:
+        print("division is : ", ans)
 
 if __name__ == "__main__":
     main()
